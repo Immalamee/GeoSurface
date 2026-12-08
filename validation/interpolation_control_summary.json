@@ -1,0 +1,42 @@
+{
+  "status": "INTERPROFILE_REVIEW_REQUIRED",
+  "elapsed_seconds": 60.127793337000185,
+  "grid": {
+    "nx": 2134,
+    "ny": 1801,
+    "xmin": 122300.0,
+    "xmax": 335600.0,
+    "ymin": 5143100.0,
+    "ymax": 5323100.0
+  },
+  "source_points_unchanged": true,
+  "export_grd_readback_exact": true,
+  "extrapolation_enabled": false,
+  "stage2_status": "ALIGNED_PROFILE_STENCILS_PRESERVED",
+  "crossings_after": 0,
+  "original_points_per_horizon": [
+    179554,
+    179554,
+    179554,
+    179554,
+    179554,
+    179554,
+    179554
+  ],
+  "domain_cells_per_horizon": [
+    2528387,
+    2528387,
+    2528387,
+    2528387,
+    2528387,
+    2528387,
+    2528387
+  ],
+  "test_totals": {
+    "regression_and_interprofile": 106,
+    "launcher": 4,
+    "subtests": 6
+  },
+  "gui_interactive_verified": false,
+  "legacy_full_144_transform_retraining": false
+}

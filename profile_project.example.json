@@ -1,0 +1,17 @@
+{
+  "schema": "geosurface.project.v1",
+  "task": "profile_extrapolation",
+  "input": "input/Горизонты.zip",
+  "output": "results/extrapolation_run",
+  "settings": {
+    "operation": "extrapolation",
+    "cell_size": 250,
+    "extrapolation_distance": 5000,
+    "validation_buffer": 200,
+    "validation_samples": 3000,
+    "forecast_validation_directions": 4,
+    "coupled_gap_extrapolation": true,
+    "order_confirmed": true,
+    "run_alignment": true
+  }
+}

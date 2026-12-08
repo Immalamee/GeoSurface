@@ -1,0 +1,14 @@
+{
+  "product": "GeoSurface Unified",
+  "release": "unified-extrapolation-2",
+  "tasks": [
+    "grid_completion",
+    "interprofile",
+    "profile_extrapolation",
+    "alignment"
+  ],
+  "default_point_task": "profile_extrapolation",
+  "legacy_stage2": "stage2-reference-preserving-v22",
+  "new_dependencies": [],
+  "geological_readiness_claim": false
+}
